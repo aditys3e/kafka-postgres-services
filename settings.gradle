@@ -1,0 +1,6 @@
+rootProject.name = 'order-events-outbox'
+
+include 'common'
+include 'order-service'
+include 'inventory-service'
+include 'payment-service'
