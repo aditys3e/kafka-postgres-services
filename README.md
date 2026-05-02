@@ -1,4 +1,4 @@
-# order-events-outbox
+# order-event-platform
 
 A learning project: event-driven microservices on Spring Boot + Kafka, focused on the patterns that matter in production.
 
